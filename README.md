@@ -1,6 +1,6 @@
 <img src="img/moka.png" width="100%">
 
-<img src="https://img.shields.io/badge/Moka-7678ed?style=for-the-badge" width="40%" alt="Moka">   
+`Moka` VSCode.   
 
 > [!NOTE]
 > 📝 VSCode - the dark theme.
