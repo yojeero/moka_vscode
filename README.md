@@ -1,6 +1,6 @@
 <img src="img/moka.png" width="100%">
 
-`Moka` VSCode.   
+# `Moka` VSCode.   
 
 > [!NOTE]
 > 📝 VSCode - the dark theme.
